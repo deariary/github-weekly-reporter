@@ -70,7 +70,7 @@
     "@types/sanitize-html": "^2.16.1",
     "@vitest/coverage-v8": "^5.0.0",
     "eslint": "^10.2.0",
-    "typescript": "^6.0.2",
+    "typescript": "^7.1.2",
     "typescript-eslint": "^8.29.1",
     "vitest": "^5.0.0"
   },
